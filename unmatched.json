@@ -894,17 +894,6 @@
         "matchedField": "english"
       },
       {
-        "id": 169755,
-        "title": "BLEACH: Thousand-Year Blood War - The Conflict",
-        "romaji": "BLEACH: Sennen Kessen-hen - Soukoku-tan",
-        "format": "TV",
-        "episodes": 14,
-        "seasonYear": 2024,
-        "score": 0.892,
-        "matchedOn": "bleach thousand year blood war part 3",
-        "matchedField": "synonym"
-      },
-      {
         "id": 185874,
         "title": "BLEACH: Thousand-Year Blood War - The Calamity",
         "romaji": "BLEACH: Sennen Kessen-hen - Kashin-tan",
@@ -913,6 +902,17 @@
         "seasonYear": 2026,
         "score": 0.892,
         "matchedOn": "bleach thousand year blood war part 4",
+        "matchedField": "synonym"
+      },
+      {
+        "id": 169755,
+        "title": "BLEACH: Thousand-Year Blood War - The Conflict",
+        "romaji": "BLEACH: Sennen Kessen-hen - Soukoku-tan",
+        "format": "TV",
+        "episodes": 14,
+        "seasonYear": 2024,
+        "score": 0.892,
+        "matchedOn": "bleach thousand year blood war part 3",
         "matchedField": "synonym"
       },
       {
@@ -5713,8 +5713,8 @@
   "pokemon": {
     "title": "Pokémon",
     "reason": "no-exact-title-match",
-    "aflEpisodes": 1143,
-    "fillerCount": 235,
+    "aflEpisodes": 1149,
+    "fillerCount": 237,
     "candidates": [
       {
         "id": 138699,
