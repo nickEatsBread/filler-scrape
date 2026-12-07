@@ -167,7 +167,7 @@
     "source": "anilist-search",
     "aflEpisodes": 40,
     "anilistEpisodes": null,
-    "resolvedAt": "2026-11-30T15:38:47.799Z"
+    "resolvedAt": "2026-12-07T15:35:49.881Z"
   },
   "black-clover": {
     "anilistId": 97940,
@@ -267,7 +267,7 @@
     "source": "anilist-search",
     "aflEpisodes": 26,
     "anilistEpisodes": 26,
-    "resolvedAt": "2026-11-30T15:42:31.125Z"
+    "resolvedAt": "2026-12-07T15:39:34.284Z"
   },
   "campione": {
     "anilistId": 12293,
@@ -427,7 +427,7 @@
     "source": "anilist-search",
     "aflEpisodes": 1222,
     "anilistEpisodes": null,
-    "resolvedAt": "2026-11-30T15:47:25.657Z"
+    "resolvedAt": "2026-12-07T15:44:30.949Z"
   },
   "detective-school-q": {
     "anilistId": 407,
@@ -1167,7 +1167,7 @@
     "source": "anilist-search",
     "aflEpisodes": 138,
     "anilistEpisodes": null,
-    "resolvedAt": "2026-11-30T16:14:27.083Z"
+    "resolvedAt": "2026-12-07T16:11:38.147Z"
   },
   "one-piece": {
     "anilistId": 21,
@@ -1177,7 +1177,7 @@
     "source": "anilist-search",
     "aflEpisodes": 1168,
     "anilistEpisodes": null,
-    "resolvedAt": "2026-11-30T16:14:33.214Z"
+    "resolvedAt": "2026-12-07T16:11:44.141Z"
   },
   "one-piece-0": {
     "anilistId": 171630,
@@ -1208,6 +1208,16 @@
     "aflEpisodes": 13,
     "anilistEpisodes": 13,
     "resolvedAt": "2026-08-03T08:31:38.760Z"
+  },
+  "orient": {
+    "anilistId": 517,
+    "title": "School Rumble: Extra Class",
+    "matchedTitle": "School Rumble Extra Class",
+    "matchedField": "english",
+    "source": "anilist-search",
+    "aflEpisodes": 2,
+    "anilistEpisodes": 2,
+    "resolvedAt": "2026-12-07T16:20:35.362Z"
   },
   "ouran-high-school-host-club": {
     "anilistId": 853,
@@ -1667,7 +1677,7 @@
     "source": "anilist-search",
     "aflEpisodes": 24,
     "anilistEpisodes": 52,
-    "resolvedAt": "2026-11-30T16:34:03.949Z"
+    "resolvedAt": "2026-12-07T16:31:20.436Z"
   },
   "yakusoku-no-neverland": {
     "anilistId": 146668,

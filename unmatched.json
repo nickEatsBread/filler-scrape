@@ -1138,17 +1138,6 @@
         "matchedField": "english"
       },
       {
-        "id": 141249,
-        "title": "Bungo Stray Dogs 4",
-        "romaji": "Bungou Stray Dogs 4th Season",
-        "format": "TV",
-        "episodes": 13,
-        "seasonYear": 2023,
-        "score": 0.938,
-        "matchedOn": "bungo stray dogs 4",
-        "matchedField": "english"
-      },
-      {
         "id": 163263,
         "title": "Bungo Stray Dogs 5",
         "romaji": "Bungou Stray Dogs 5th Season",
@@ -1157,6 +1146,17 @@
         "seasonYear": 2023,
         "score": 0.938,
         "matchedOn": "bungo stray dogs 5",
+        "matchedField": "english"
+      },
+      {
+        "id": 141249,
+        "title": "Bungo Stray Dogs 4",
+        "romaji": "Bungou Stray Dogs 4th Season",
+        "format": "TV",
+        "episodes": 13,
+        "seasonYear": 2023,
+        "score": 0.938,
+        "matchedOn": "bungo stray dogs 4",
         "matchedField": "english"
       }
     ]
@@ -4014,14 +4014,14 @@
         "matchedField": "romaji"
       },
       {
-        "id": 172463,
-        "title": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
-        "romaji": "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+        "id": 209895,
+        "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen",
+        "romaji": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen",
         "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2026,
+        "episodes": null,
+        "seasonYear": null,
         "score": 0.703,
-        "matchedOn": "jujutsu kaisen 3rd season",
+        "matchedOn": "jujutsu kaisen 4th season",
         "matchedField": "synonym"
       }
     ]
@@ -5585,13 +5585,6 @@
       }
     ]
   },
-  "orient": {
-    "title": "School Rumble: Extra Class",
-    "reason": "no-candidates",
-    "aflEpisodes": 2,
-    "fillerCount": 0,
-    "candidates": []
-  },
   "outlaw-star": {
     "title": "Outlaw Star",
     "reason": "episode-count-overflow",
@@ -5713,7 +5706,7 @@
   "pokemon": {
     "title": "Pokémon",
     "reason": "no-exact-title-match",
-    "aflEpisodes": 1149,
+    "aflEpisodes": 1161,
     "fillerCount": 237,
     "candidates": [
       {
@@ -6118,13 +6111,13 @@
       {
         "id": 100049,
         "title": "Re:ZERO -Starting Life in Another World- OVAs",
-        "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu OVAs",
+        "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu OVA",
         "format": "OVA",
         "episodes": 2,
         "seasonYear": 2018,
-        "score": 0.937,
-        "matchedOn": "re zero starting life in another world ovas",
-        "matchedField": "english"
+        "score": 0.947,
+        "matchedOn": "re zero kara hajimeru isekai seikatsu ova",
+        "matchedField": "romaji"
       },
       {
         "id": 108632,
@@ -6576,18 +6569,18 @@
       },
       {
         "id": 517,
-        "title": "School Rumble OVA",
+        "title": "School Rumble Extra Class",
         "romaji": "School Rumble Ichi Gakki Hoshuu",
         "format": "OVA",
         "episodes": 2,
         "seasonYear": 2005,
         "score": 0.857,
         "matchedOn": "school rumble ova",
-        "matchedField": "english"
+        "matchedField": "synonym"
       },
       {
         "id": 846,
-        "title": "School Rumble 2nd Term",
+        "title": "School Rumble 2nd Semester",
         "romaji": "School Rumble Ni Gakki",
         "format": "TV",
         "episodes": 26,
@@ -6598,7 +6591,7 @@
       },
       {
         "id": 4015,
-        "title": "School Rumble Third Term",
+        "title": "School Rumble San Gakki",
         "romaji": "School Rumble San Gakki",
         "format": "OVA",
         "episodes": 2,
@@ -6936,15 +6929,15 @@
         "matchedField": "synonym"
       },
       {
-        "id": 177098,
-        "title": "Street Fighter 6 VS SPY×FAMILY CODE: White",
-        "romaji": "Street Fighter 6 × SPY×FAMILY CODE: White",
-        "format": "SPECIAL",
-        "episodes": 1,
-        "seasonYear": 2023,
-        "score": 0.595,
-        "matchedOn": "6 x spy x family code white",
-        "matchedField": "synonym"
+        "id": 219714,
+        "title": "SPY x FAMILY Season 4",
+        "romaji": "SPY×FAMILY Season 4",
+        "format": "TV",
+        "episodes": null,
+        "seasonYear": null,
+        "score": 0.71,
+        "matchedOn": "spy x family season 4",
+        "matchedField": "romaji"
       }
     ]
   },
