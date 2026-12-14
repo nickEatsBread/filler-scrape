@@ -3012,7 +3012,7 @@
       {
         "id": 801,
         "title": "Ghost in the Shell: Stand Alone Complex 2nd GIG",
-        "romaji": "Koukaku Kidoutai: Stand Alone Complex 2nd GIG",
+        "romaji": "Koukaku Kidoutai S.A.C. 2nd GIG",
         "format": "TV",
         "episodes": 26,
         "seasonYear": 2004,
@@ -4497,17 +4497,6 @@
         "matchedField": "english"
       },
       {
-        "id": 16894,
-        "title": "Kuroko's Basketball 2",
-        "romaji": "Kuroko no Basket 2nd SEASON",
-        "format": "TV",
-        "episodes": 25,
-        "seasonYear": 2013,
-        "score": 0.944,
-        "matchedOn": "kurokos basketball 2",
-        "matchedField": "english"
-      },
-      {
         "id": 20725,
         "title": "Kuroko's Basketball 3",
         "romaji": "Kuroko no Basket 3rd SEASON",
@@ -4516,6 +4505,17 @@
         "seasonYear": 2015,
         "score": 0.944,
         "matchedOn": "kurokos basketball 3",
+        "matchedField": "english"
+      },
+      {
+        "id": 16894,
+        "title": "Kuroko's Basketball 2",
+        "romaji": "Kuroko no Basket 2nd SEASON",
+        "format": "TV",
+        "episodes": 25,
+        "seasonYear": 2013,
+        "score": 0.944,
+        "matchedOn": "kurokos basketball 2",
         "matchedField": "english"
       },
       {
@@ -4874,7 +4874,7 @@
         "romaji": "Maken-ki!: Doki Doki! Maken-ki! Himitsu no Kunren",
         "format": "SPECIAL",
         "episodes": 6,
-        "seasonYear": 2011,
+        "seasonYear": 2012,
         "score": 0.609,
         "matchedOn": "maken ki specials",
         "matchedField": "synonym"
@@ -6249,17 +6249,6 @@
         "matchedField": "english"
       },
       {
-        "id": 213581,
-        "title": "Kanojo, Okarishimasu 6th Season",
-        "romaji": "Kanojo, Okarishimasu 6th Season",
-        "format": null,
-        "episodes": null,
-        "seasonYear": null,
-        "score": 0.78,
-        "matchedOn": "rent a girlfriend season 6",
-        "matchedField": "synonym"
-      },
-      {
         "id": 154745,
         "title": "Rent-a-Girlfriend Season 3",
         "romaji": "Kanojo, Okarishimasu 3rd Season",
@@ -6268,6 +6257,17 @@
         "seasonYear": 2023,
         "score": 0.78,
         "matchedOn": "rent a girlfriend season 3",
+        "matchedField": "english"
+      },
+      {
+        "id": 124410,
+        "title": "Rent-a-Girlfriend Season 2",
+        "romaji": "Kanojo, Okarishimasu 2nd Season",
+        "format": "TV",
+        "episodes": 12,
+        "seasonYear": 2022,
+        "score": 0.78,
+        "matchedOn": "rent a girlfriend season 2",
         "matchedField": "english"
       }
     ]

@@ -167,7 +167,7 @@
     "source": "anilist-search",
     "aflEpisodes": 40,
     "anilistEpisodes": null,
-    "resolvedAt": "2026-12-07T15:35:49.881Z"
+    "resolvedAt": "2026-12-14T21:03:48.874Z"
   },
   "black-clover": {
     "anilistId": 97940,
@@ -267,7 +267,7 @@
     "source": "anilist-search",
     "aflEpisodes": 26,
     "anilistEpisodes": 26,
-    "resolvedAt": "2026-12-07T15:39:34.284Z"
+    "resolvedAt": "2026-12-14T21:07:34.692Z"
   },
   "campione": {
     "anilistId": 12293,
@@ -425,9 +425,9 @@
     "matchedTitle": "Detective Conan",
     "matchedField": "english",
     "source": "anilist-search",
-    "aflEpisodes": 1222,
+    "aflEpisodes": 1225,
     "anilistEpisodes": null,
-    "resolvedAt": "2026-12-07T15:44:30.949Z"
+    "resolvedAt": "2026-12-14T21:12:29.291Z"
   },
   "detective-school-q": {
     "anilistId": 407,
@@ -1167,7 +1167,7 @@
     "source": "anilist-search",
     "aflEpisodes": 138,
     "anilistEpisodes": null,
-    "resolvedAt": "2026-12-07T16:11:38.147Z"
+    "resolvedAt": "2026-12-14T21:39:35.964Z"
   },
   "one-piece": {
     "anilistId": 21,
@@ -1177,7 +1177,7 @@
     "source": "anilist-search",
     "aflEpisodes": 1168,
     "anilistEpisodes": null,
-    "resolvedAt": "2026-12-07T16:11:44.141Z"
+    "resolvedAt": "2026-12-14T21:39:42.163Z"
   },
   "one-piece-0": {
     "anilistId": 171630,
@@ -1677,7 +1677,7 @@
     "source": "anilist-search",
     "aflEpisodes": 24,
     "anilistEpisodes": 52,
-    "resolvedAt": "2026-12-07T16:31:20.436Z"
+    "resolvedAt": "2026-12-14T21:59:10.246Z"
   },
   "yakusoku-no-neverland": {
     "anilistId": 146668,
