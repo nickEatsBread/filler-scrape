@@ -4014,14 +4014,14 @@
         "matchedField": "romaji"
       },
       {
-        "id": 209895,
-        "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen",
-        "romaji": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen",
+        "id": 172463,
+        "title": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
+        "romaji": "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
         "format": "TV",
-        "episodes": null,
-        "seasonYear": null,
+        "episodes": 12,
+        "seasonYear": 2026,
         "score": 0.703,
-        "matchedOn": "jujutsu kaisen 4th season",
+        "matchedOn": "jujutsu kaisen 3rd season",
         "matchedField": "synonym"
       }
     ]
@@ -4497,17 +4497,6 @@
         "matchedField": "english"
       },
       {
-        "id": 20725,
-        "title": "Kuroko's Basketball 3",
-        "romaji": "Kuroko no Basket 3rd SEASON",
-        "format": "TV",
-        "episodes": 25,
-        "seasonYear": 2015,
-        "score": 0.944,
-        "matchedOn": "kurokos basketball 3",
-        "matchedField": "english"
-      },
-      {
         "id": 16894,
         "title": "Kuroko's Basketball 2",
         "romaji": "Kuroko no Basket 2nd SEASON",
@@ -4516,6 +4505,17 @@
         "seasonYear": 2013,
         "score": 0.944,
         "matchedOn": "kurokos basketball 2",
+        "matchedField": "english"
+      },
+      {
+        "id": 20725,
+        "title": "Kuroko's Basketball 3",
+        "romaji": "Kuroko no Basket 3rd SEASON",
+        "format": "TV",
+        "episodes": 25,
+        "seasonYear": 2015,
+        "score": 0.944,
+        "matchedOn": "kurokos basketball 3",
         "matchedField": "english"
       },
       {
@@ -5706,7 +5706,7 @@
   "pokemon": {
     "title": "Pokémon",
     "reason": "no-exact-title-match",
-    "aflEpisodes": 1161,
+    "aflEpisodes": 1163,
     "fillerCount": 237,
     "candidates": [
       {
@@ -6934,7 +6934,7 @@
         "romaji": "SPY×FAMILY Season 4",
         "format": "TV",
         "episodes": null,
-        "seasonYear": null,
+        "seasonYear": 2027,
         "score": 0.71,
         "matchedOn": "spy x family season 4",
         "matchedField": "romaji"
