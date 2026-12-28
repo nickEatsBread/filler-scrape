@@ -83,6 +83,17 @@
         "matchedField": "english"
       },
       {
+        "id": 186743,
+        "title": "Toaru Kagaku no Railgun F",
+        "romaji": "Toaru Kagaku no Railgun F",
+        "format": "TV",
+        "episodes": null,
+        "seasonYear": null,
+        "score": 0.957,
+        "matchedOn": "toaru kagaku no railgun f",
+        "matchedField": "romaji"
+      },
+      {
         "id": 9047,
         "title": "Toaru Kagaku no Railgun: Misaka-san wa Ima Chuumoku no Mato Desukara",
         "romaji": "Toaru Kagaku no Railgun: Misaka-san wa Ima Chuumoku no Mato Desukara",
@@ -91,17 +102,6 @@
         "seasonYear": 2010,
         "score": 0.931,
         "matchedOn": "a certain scientific railgun ova",
-        "matchedField": "synonym"
-      },
-      {
-        "id": 8023,
-        "title": "Toaru Kagaku no Railgun: Motto Marutto Railgun",
-        "romaji": "Toaru Kagaku no Railgun: Motto Marutto Railgun",
-        "format": "SPECIAL",
-        "episodes": 2,
-        "seasonYear": 2010,
-        "score": 0.917,
-        "matchedOn": "toaru kagaku no railgun mmr",
         "matchedField": "synonym"
       }
     ]
@@ -5706,7 +5706,7 @@
   "pokemon": {
     "title": "Pokémon",
     "reason": "no-exact-title-match",
-    "aflEpisodes": 1163,
+    "aflEpisodes": 1167,
     "fillerCount": 237,
     "candidates": [
       {
@@ -6249,17 +6249,6 @@
         "matchedField": "english"
       },
       {
-        "id": 154745,
-        "title": "Rent-a-Girlfriend Season 3",
-        "romaji": "Kanojo, Okarishimasu 3rd Season",
-        "format": "TV",
-        "episodes": 12,
-        "seasonYear": 2023,
-        "score": 0.78,
-        "matchedOn": "rent a girlfriend season 3",
-        "matchedField": "english"
-      },
-      {
         "id": 124410,
         "title": "Rent-a-Girlfriend Season 2",
         "romaji": "Kanojo, Okarishimasu 2nd Season",
@@ -6268,6 +6257,17 @@
         "seasonYear": 2022,
         "score": 0.78,
         "matchedOn": "rent a girlfriend season 2",
+        "matchedField": "english"
+      },
+      {
+        "id": 179344,
+        "title": "Rent-a-Girlfriend Season 4",
+        "romaji": "Kanojo, Okarishimasu 4th Season",
+        "format": "ONA",
+        "episodes": 12,
+        "seasonYear": 2025,
+        "score": 0.78,
+        "matchedOn": "rent a girlfriend season 4",
         "matchedField": "english"
       }
     ]
@@ -7275,17 +7275,6 @@
         "matchedField": "romaji"
       },
       {
-        "id": 178083,
-        "title": "Tokyo Revengers: War of the Three Titans Arc",
-        "romaji": "Tokyo Revengers: Santen Sensou-hen",
-        "format": "TV",
-        "episodes": 13,
-        "seasonYear": 2026,
-        "score": 0.8,
-        "matchedOn": "tokyo revengers sequel",
-        "matchedField": "synonym"
-      },
-      {
         "id": 163329,
         "title": "Tokyo Revengers Season 2 Part 2",
         "romaji": "Tokyo Revengers: Tenjiku-hen",
@@ -7316,6 +7305,17 @@
         "seasonYear": 2021,
         "score": 0.718,
         "matchedOn": "tokyo revengers chibi reve",
+        "matchedField": "romaji"
+      },
+      {
+        "id": 178083,
+        "title": "Tokyo Revengers: War of the Three Titans Arc",
+        "romaji": "Tokyo Revengers: Santen Sensou-hen",
+        "format": "TV",
+        "episodes": 13,
+        "seasonYear": 2026,
+        "score": 0.609,
+        "matchedOn": "tokyo revengers santen sensou hen",
         "matchedField": "romaji"
       }
     ]
